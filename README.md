@@ -29,4 +29,4 @@ python3 -IB -m unittest discover -s tests
 
 В `module.json` хранится контракт версии 1. Точка входа — `LightingModule.qml`. Содержимое `profile/` попадает в общий профиль Quickshell только после выбора модуля. Изменения в контракте требуют обновления каталога в репозитории Control.
 
-Исходная версия выделена из `dogma03/sandy-shell` на коммите `de6e0cf`. Там сохранена история до разделения.
+Исходная версия выделена из [dogma03/Revelation-shell](https://github.com/dogma03/Revelation-shell) на коммите `de6e0cf`. Там сохранена история до разделения.
