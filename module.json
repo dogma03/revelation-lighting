@@ -1,0 +1,24 @@
+{
+  "api": 1,
+  "id": "lighting",
+  "title": [
+    "Подсветка клавиатур",
+    "Keyboard lighting"
+  ],
+  "summary": [
+    "Синхронизация RGB с палитрой, экраном или обоями.",
+    "Sync keyboard lighting with a palette, display or wallpaper."
+  ],
+  "requires": [
+    "services"
+  ],
+  "entry": "LightingModule",
+  "binaries": [],
+  "shared": [],
+  "copies": {},
+  "packages": [
+    "openrgb",
+    "grim",
+    "python-pillow"
+  ]
+}

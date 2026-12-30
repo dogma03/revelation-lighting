@@ -1,0 +1,4 @@
+# Internal ASUS TUF LampArray controllers. The USB device with the same
+# vendor/product numbers uses a different protocol. Limit to these I²C parents.
+SUBSYSTEM=="hidraw", KERNELS=="0018:0B05:19B6.*", ENV{.REVELATION_TUF}="1"
+SUBSYSTEM=="hidraw", ENV{.REVELATION_TUF}=="1", KERNELS=="i2c-ITE51368:*|i2c-ITE5570:*", TAG+="uaccess"
