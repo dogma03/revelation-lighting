@@ -1,0 +1,20 @@
+# Подсветка клавиатур. Режим wallpaper сохраняет цвет во время игры.
+enabled = false
+source = "dominant"             # dominant, average, palette, wallpaper
+output = ""                     # Имя монитора, например "eDP-1", или автоматически
+all_keyboards = true
+openrgb = false                 # Принудительно использовать OpenRGB
+start_server = true
+brighten = true
+brightness = 80                 # 10–100 %
+tempo = "normal"                # soft, normal, fast
+palette_slot = 0                # 0 для акцента или номер цвета 1–6
+notifications = false
+layout = false
+
+[calibration]
+saturation = 100                # 0–200 %
+minimum = 0                     # 0–100 %
+red = 100                       # 0–150 %
+green = 100
+blue = 100
